@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-11-30T11:34:58.128Z",
+  "exportedAt": "2026-11-30T11:35:07.559Z",
   "people": [
     {
       "id": "p_anna",
@@ -144,57 +144,6 @@
       "history": [],
       "createdAt": "2026-10-21T22:06:47.843Z",
       "updatedAt": "2026-11-08T17:47:43.469Z"
-    },
-    {
-      "id": "t_mvjnqb2bt5ixcu",
-      "title": "Повтор вебинара Тест-драйв профессии",
-      "notes": "перенос на другой день и время - утверждается...",
-      "date": "2026-12-01",
-      "startTime": "11:00",
-      "endTime": "21:30",
-      "assigneeId": "p_anna",
-      "priority": "high",
-      "status": "cancelled",
-      "seriesId": "",
-      "repeat": null,
-      "history": [
-        {
-          "type": "rescheduled",
-          "at": "2026-11-12T19:49:56.337Z",
-          "from": {
-            "date": "2026-11-12",
-            "startTime": "20:00",
-            "endTime": "21:30",
-            "status": "todo"
-          },
-          "to": {
-            "date": "2026-11-24",
-            "startTime": "11:00",
-            "endTime": "21:30",
-            "status": "rescheduled"
-          },
-          "note": ""
-        },
-        {
-          "type": "status",
-          "at": "2026-11-23T10:23:02.573Z",
-          "from": {
-            "date": "",
-            "startTime": "",
-            "endTime": "",
-            "status": "rescheduled"
-          },
-          "to": {
-            "date": "",
-            "startTime": "",
-            "endTime": "",
-            "status": "cancelled"
-          },
-          "note": ""
-        }
-      ],
-      "createdAt": "2026-10-22T14:49:38.435Z",
-      "updatedAt": "2026-11-24T20:46:27.051Z"
     },
     {
       "id": "t_mvjo2q5s98baql",
