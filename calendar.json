@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-11-30T11:34:34.668Z",
+  "exportedAt": "2026-11-30T11:34:58.128Z",
   "people": [
     {
       "id": "p_anna",
@@ -2378,6 +2378,22 @@
       "history": [],
       "createdAt": "2026-11-25T12:18:04.460Z",
       "updatedAt": "2026-11-25T17:00:12.690Z"
+    },
+    {
+      "id": "t_mx36y60kav9z4c",
+      "title": "Созвон с Владой по ботам Сенлер",
+      "notes": "",
+      "date": "2026-11-30",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "priority": "pr_mvimng6zi9fye5",
+      "status": "todo",
+      "seriesId": "",
+      "repeat": null,
+      "history": [],
+      "createdAt": "2026-11-30T11:34:57.524Z",
+      "updatedAt": "2026-11-30T11:34:57.524Z"
     }
   ],
   "priorities": {
