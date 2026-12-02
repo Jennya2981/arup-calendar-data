@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-02T21:16:04.275Z",
+  "exportedAt": "2026-12-02T21:16:35.444Z",
   "people": [
     {
       "id": "p_anna",
@@ -2359,6 +2359,22 @@
       "history": [],
       "createdAt": "2026-11-30T11:35:30.922Z",
       "updatedAt": "2026-11-30T11:35:30.922Z"
+    },
+    {
+      "id": "t_mx6mluaijg10hw",
+      "title": "Созвон с Натальей? Документы ученика",
+      "notes": "время уточняется",
+      "date": "2026-12-02",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_anna",
+      "priority": "pr_mvimng6zi9fye5",
+      "status": "todo",
+      "seriesId": "",
+      "repeat": null,
+      "history": [],
+      "createdAt": "2026-12-02T21:16:34.842Z",
+      "updatedAt": "2026-12-02T21:16:34.842Z"
     }
   ],
   "priorities": {
