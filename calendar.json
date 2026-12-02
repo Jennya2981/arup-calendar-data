@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-02T21:17:45.825Z",
+  "exportedAt": "2026-12-02T21:18:07.848Z",
   "people": [
     {
       "id": "p_anna",
@@ -2391,6 +2391,22 @@
       "history": [],
       "createdAt": "2026-12-02T21:17:45.223Z",
       "updatedAt": "2026-12-02T21:17:45.223Z"
+    },
+    {
+      "id": "t_mx6mntl4qatsd4",
+      "title": "Созвон с Владой, настройка чат-ботов",
+      "notes": "",
+      "date": "2026-12-03",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_igor",
+      "priority": "pr_mvimng6zi9fye5",
+      "status": "todo",
+      "seriesId": "",
+      "repeat": null,
+      "history": [],
+      "createdAt": "2026-12-02T21:18:07.240Z",
+      "updatedAt": "2026-12-02T21:18:07.240Z"
     }
   ],
   "priorities": {
