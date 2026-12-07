@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-07T12:44:00.776Z",
+  "exportedAt": "2026-12-07T12:44:08.954Z",
   "people": [
     {
       "id": "p_anna",
@@ -2369,12 +2369,30 @@
       "endTime": "",
       "assigneeId": "p_anna",
       "priority": "pr_mvimng6zi9fye5",
-      "status": "todo",
+      "status": "rescheduled",
       "seriesId": "",
       "repeat": null,
-      "history": [],
+      "history": [
+        {
+          "type": "rescheduled",
+          "at": "2026-12-07T12:44:08.344Z",
+          "from": {
+            "date": "2026-12-03",
+            "startTime": "",
+            "endTime": "",
+            "status": "todo"
+          },
+          "to": {
+            "date": "2026-12-03",
+            "startTime": "",
+            "endTime": "",
+            "status": "rescheduled"
+          },
+          "note": ""
+        }
+      ],
       "createdAt": "2026-12-02T21:16:34.842Z",
-      "updatedAt": "2026-12-02T21:16:38.935Z"
+      "updatedAt": "2026-12-07T12:44:08.344Z"
     },
     {
       "id": "t_mx6mnclj1gaxdf",
