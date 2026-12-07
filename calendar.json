@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-07T12:44:13.582Z",
+  "exportedAt": "2026-12-07T12:44:16.850Z",
   "people": [
     {
       "id": "p_anna",
@@ -2353,12 +2353,12 @@
       "endTime": "",
       "assigneeId": "p_mvimjmbq93u8vl",
       "priority": "low",
-      "status": "todo",
+      "status": "done",
       "seriesId": "",
       "repeat": null,
       "history": [],
       "createdAt": "2026-11-30T11:35:30.922Z",
-      "updatedAt": "2026-11-30T11:35:30.922Z"
+      "updatedAt": "2026-12-07T12:44:16.249Z"
     },
     {
       "id": "t_mx6mluaijg10hw",
