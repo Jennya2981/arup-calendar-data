@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-08T14:17:34.548Z",
+  "exportedAt": "2026-12-08T14:17:54.006Z",
   "people": [
     {
       "id": "p_anna",
@@ -2363,13 +2363,13 @@
     {
       "id": "t_mx6mluaijg10hw",
       "title": "Созвон с Натальей? Документы ученика",
-      "notes": "время уточняется",
+      "notes": "изучить процесс оформления итоговых документов",
       "date": "2026-12-08",
       "startTime": "",
       "endTime": "",
       "assigneeId": "p_anna",
       "priority": "pr_mvimng6zi9fye5",
-      "status": "rescheduled",
+      "status": "done",
       "seriesId": "",
       "repeat": null,
       "history": [
@@ -2389,10 +2389,21 @@
             "status": "rescheduled"
           },
           "note": ""
+        },
+        {
+          "type": "status",
+          "at": "2026-12-08T14:17:53.397Z",
+          "from": {
+            "status": "rescheduled"
+          },
+          "to": {
+            "status": "done"
+          },
+          "note": ""
         }
       ],
       "createdAt": "2026-12-02T21:16:34.842Z",
-      "updatedAt": "2026-12-08T14:17:32.582Z"
+      "updatedAt": "2026-12-08T14:17:53.397Z"
     },
     {
       "id": "t_mx6mnclj1gaxdf",
