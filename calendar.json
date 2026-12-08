@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-08T14:17:33.191Z",
+  "exportedAt": "2026-12-08T14:17:34.548Z",
   "people": [
     {
       "id": "p_anna",
@@ -2430,7 +2430,7 @@
       "id": "t_mxd9hx64pms9qb",
       "title": "Созвон с Владой (правки тильда сайт)",
       "notes": "",
-      "date": "2026-12-07",
+      "date": "2026-12-09",
       "startTime": "",
       "endTime": "",
       "assigneeId": "p_mvimjmbq93u8vl",
@@ -2440,7 +2440,7 @@
       "repeat": null,
       "history": [],
       "createdAt": "2026-12-07T12:44:00.172Z",
-      "updatedAt": "2026-12-07T12:44:00.172Z"
+      "updatedAt": "2026-12-08T14:17:33.948Z"
     }
   ],
   "priorities": {
