@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-07T12:44:24.621Z",
+  "exportedAt": "2026-12-08T14:17:33.191Z",
   "people": [
     {
       "id": "p_anna",
@@ -2364,7 +2364,7 @@
       "id": "t_mx6mluaijg10hw",
       "title": "Созвон с Натальей? Документы ученика",
       "notes": "время уточняется",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "startTime": "",
       "endTime": "",
       "assigneeId": "p_anna",
@@ -2392,7 +2392,7 @@
         }
       ],
       "createdAt": "2026-12-02T21:16:34.842Z",
-      "updatedAt": "2026-12-07T12:44:24.020Z"
+      "updatedAt": "2026-12-08T14:17:32.582Z"
     },
     {
       "id": "t_mx6mnclj1gaxdf",
