@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-08T14:18:37.588Z",
+  "exportedAt": "2026-12-08T14:19:01.900Z",
   "people": [
     {
       "id": "p_anna",
@@ -2612,6 +2612,166 @@
       "history": [],
       "createdAt": "2026-12-08T14:18:36.988Z",
       "updatedAt": "2026-12-08T14:18:36.988Z"
+    },
+    {
+      "id": "t_mxesbyupoz43pr",
+      "title": "Пост Спец",
+      "notes": "",
+      "date": "2026-12-10",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "priority": "low",
+      "status": "todo",
+      "seriesId": "s_mxesbyup12ic78",
+      "repeat": {
+        "freq": "weekly",
+        "interval": 1,
+        "until": "2027-01-31"
+      },
+      "history": [],
+      "createdAt": "2026-12-08T14:19:01.297Z",
+      "updatedAt": "2026-12-08T14:19:01.297Z"
+    },
+    {
+      "id": "t_mxesbyupgv8eqe",
+      "title": "Пост Спец",
+      "notes": "",
+      "date": "2026-12-17",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "priority": "low",
+      "status": "todo",
+      "seriesId": "s_mxesbyup12ic78",
+      "repeat": {
+        "freq": "weekly",
+        "interval": 1,
+        "until": "2027-01-31"
+      },
+      "history": [],
+      "createdAt": "2026-12-08T14:19:01.297Z",
+      "updatedAt": "2026-12-08T14:19:01.297Z"
+    },
+    {
+      "id": "t_mxesbyupav9l5k",
+      "title": "Пост Спец",
+      "notes": "",
+      "date": "2026-12-24",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "priority": "low",
+      "status": "todo",
+      "seriesId": "s_mxesbyup12ic78",
+      "repeat": {
+        "freq": "weekly",
+        "interval": 1,
+        "until": "2027-01-31"
+      },
+      "history": [],
+      "createdAt": "2026-12-08T14:19:01.297Z",
+      "updatedAt": "2026-12-08T14:19:01.297Z"
+    },
+    {
+      "id": "t_mxesbyuph89lw6",
+      "title": "Пост Спец",
+      "notes": "",
+      "date": "2026-12-31",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "priority": "low",
+      "status": "todo",
+      "seriesId": "s_mxesbyup12ic78",
+      "repeat": {
+        "freq": "weekly",
+        "interval": 1,
+        "until": "2027-01-31"
+      },
+      "history": [],
+      "createdAt": "2026-12-08T14:19:01.297Z",
+      "updatedAt": "2026-12-08T14:19:01.297Z"
+    },
+    {
+      "id": "t_mxesbyup28zcwj",
+      "title": "Пост Спец",
+      "notes": "",
+      "date": "2027-01-07",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "priority": "low",
+      "status": "todo",
+      "seriesId": "s_mxesbyup12ic78",
+      "repeat": {
+        "freq": "weekly",
+        "interval": 1,
+        "until": "2027-01-31"
+      },
+      "history": [],
+      "createdAt": "2026-12-08T14:19:01.297Z",
+      "updatedAt": "2026-12-08T14:19:01.297Z"
+    },
+    {
+      "id": "t_mxesbyupf77j3o",
+      "title": "Пост Спец",
+      "notes": "",
+      "date": "2027-01-14",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "priority": "low",
+      "status": "todo",
+      "seriesId": "s_mxesbyup12ic78",
+      "repeat": {
+        "freq": "weekly",
+        "interval": 1,
+        "until": "2027-01-31"
+      },
+      "history": [],
+      "createdAt": "2026-12-08T14:19:01.297Z",
+      "updatedAt": "2026-12-08T14:19:01.297Z"
+    },
+    {
+      "id": "t_mxesbyupyf8ner",
+      "title": "Пост Спец",
+      "notes": "",
+      "date": "2027-01-21",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "priority": "low",
+      "status": "todo",
+      "seriesId": "s_mxesbyup12ic78",
+      "repeat": {
+        "freq": "weekly",
+        "interval": 1,
+        "until": "2027-01-31"
+      },
+      "history": [],
+      "createdAt": "2026-12-08T14:19:01.297Z",
+      "updatedAt": "2026-12-08T14:19:01.297Z"
+    },
+    {
+      "id": "t_mxesbyupfwtgph",
+      "title": "Пост Спец",
+      "notes": "",
+      "date": "2027-01-28",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "priority": "low",
+      "status": "todo",
+      "seriesId": "s_mxesbyup12ic78",
+      "repeat": {
+        "freq": "weekly",
+        "interval": 1,
+        "until": "2027-01-31"
+      },
+      "history": [],
+      "createdAt": "2026-12-08T14:19:01.297Z",
+      "updatedAt": "2026-12-08T14:19:01.297Z"
     }
   ],
   "priorities": {
