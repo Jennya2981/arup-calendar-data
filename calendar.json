@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-08T14:18:11.129Z",
+  "exportedAt": "2026-12-08T14:18:37.588Z",
   "people": [
     {
       "id": "p_anna",
@@ -2463,11 +2463,155 @@
       "assigneeId": "p_mvimjmbq93u8vl",
       "priority": "low",
       "status": "doing",
-      "seriesId": "",
-      "repeat": null,
+      "seriesId": "t_mxesavoexnbysb",
+      "repeat": {
+        "freq": "weekly",
+        "interval": 1,
+        "until": "2027-01-31"
+      },
       "history": [],
       "createdAt": "2026-12-08T14:18:10.526Z",
-      "updatedAt": "2026-12-08T14:18:10.526Z"
+      "updatedAt": "2026-12-08T14:18:36.988Z"
+    },
+    {
+      "id": "t_mxesbg3g2fabdx",
+      "title": "Пост Спец",
+      "notes": "",
+      "date": "2026-12-15",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "priority": "low",
+      "status": "doing",
+      "seriesId": "t_mxesavoexnbysb",
+      "repeat": {
+        "freq": "weekly",
+        "interval": 1,
+        "until": "2027-01-31"
+      },
+      "history": [],
+      "createdAt": "2026-12-08T14:18:36.988Z",
+      "updatedAt": "2026-12-08T14:18:36.988Z"
+    },
+    {
+      "id": "t_mxesbg3g9q9rfh",
+      "title": "Пост Спец",
+      "notes": "",
+      "date": "2026-12-22",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "priority": "low",
+      "status": "doing",
+      "seriesId": "t_mxesavoexnbysb",
+      "repeat": {
+        "freq": "weekly",
+        "interval": 1,
+        "until": "2027-01-31"
+      },
+      "history": [],
+      "createdAt": "2026-12-08T14:18:36.988Z",
+      "updatedAt": "2026-12-08T14:18:36.988Z"
+    },
+    {
+      "id": "t_mxesbg3g6vpq67",
+      "title": "Пост Спец",
+      "notes": "",
+      "date": "2026-12-29",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "priority": "low",
+      "status": "doing",
+      "seriesId": "t_mxesavoexnbysb",
+      "repeat": {
+        "freq": "weekly",
+        "interval": 1,
+        "until": "2027-01-31"
+      },
+      "history": [],
+      "createdAt": "2026-12-08T14:18:36.988Z",
+      "updatedAt": "2026-12-08T14:18:36.988Z"
+    },
+    {
+      "id": "t_mxesbg3g9pb1au",
+      "title": "Пост Спец",
+      "notes": "",
+      "date": "2027-01-05",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "priority": "low",
+      "status": "doing",
+      "seriesId": "t_mxesavoexnbysb",
+      "repeat": {
+        "freq": "weekly",
+        "interval": 1,
+        "until": "2027-01-31"
+      },
+      "history": [],
+      "createdAt": "2026-12-08T14:18:36.988Z",
+      "updatedAt": "2026-12-08T14:18:36.988Z"
+    },
+    {
+      "id": "t_mxesbg3gobg4cn",
+      "title": "Пост Спец",
+      "notes": "",
+      "date": "2027-01-12",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "priority": "low",
+      "status": "doing",
+      "seriesId": "t_mxesavoexnbysb",
+      "repeat": {
+        "freq": "weekly",
+        "interval": 1,
+        "until": "2027-01-31"
+      },
+      "history": [],
+      "createdAt": "2026-12-08T14:18:36.988Z",
+      "updatedAt": "2026-12-08T14:18:36.988Z"
+    },
+    {
+      "id": "t_mxesbg3gy4fclv",
+      "title": "Пост Спец",
+      "notes": "",
+      "date": "2027-01-19",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "priority": "low",
+      "status": "doing",
+      "seriesId": "t_mxesavoexnbysb",
+      "repeat": {
+        "freq": "weekly",
+        "interval": 1,
+        "until": "2027-01-31"
+      },
+      "history": [],
+      "createdAt": "2026-12-08T14:18:36.988Z",
+      "updatedAt": "2026-12-08T14:18:36.988Z"
+    },
+    {
+      "id": "t_mxesbg3gmr1j64",
+      "title": "Пост Спец",
+      "notes": "",
+      "date": "2027-01-26",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "priority": "low",
+      "status": "doing",
+      "seriesId": "t_mxesavoexnbysb",
+      "repeat": {
+        "freq": "weekly",
+        "interval": 1,
+        "until": "2027-01-31"
+      },
+      "history": [],
+      "createdAt": "2026-12-08T14:18:36.988Z",
+      "updatedAt": "2026-12-08T14:18:36.988Z"
     }
   ],
   "priorities": {
