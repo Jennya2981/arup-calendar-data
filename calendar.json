@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-10T20:35:50.037Z",
+  "exportedAt": "2026-12-10T20:35:53.310Z",
   "people": [
     {
       "id": "p_anna",
@@ -2628,7 +2628,7 @@
       "endTime": "",
       "assigneeId": "p_mvimjmbq93u8vl",
       "priority": "low",
-      "status": "todo",
+      "status": "done",
       "seriesId": "s_mxesbyup12ic78",
       "repeat": {
         "freq": "weekly",
@@ -2637,7 +2637,7 @@
       },
       "history": [],
       "createdAt": "2026-12-08T14:19:01.297Z",
-      "updatedAt": "2026-12-08T14:19:01.297Z"
+      "updatedAt": "2026-12-10T20:35:52.705Z"
     },
     {
       "id": "t_mxesbyupgv8eqe",
