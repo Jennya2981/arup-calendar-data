@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-10T20:35:53.310Z",
+  "exportedAt": "2026-12-10T20:36:24.236Z",
   "people": [
     {
       "id": "p_anna",
@@ -2778,6 +2778,22 @@
       "history": [],
       "createdAt": "2026-12-08T14:19:01.297Z",
       "updatedAt": "2026-12-08T14:19:01.297Z"
+    },
+    {
+      "id": "t_mxi0oz482cseii",
+      "title": "ВЕБИНАР общий",
+      "notes": "",
+      "date": "2026-12-22",
+      "startTime": "20:00",
+      "endTime": "21:30",
+      "assigneeId": "p_anna",
+      "priority": "high",
+      "status": "doing",
+      "seriesId": "",
+      "repeat": null,
+      "history": [],
+      "createdAt": "2026-12-10T20:36:23.624Z",
+      "updatedAt": "2026-12-10T20:36:23.624Z"
     }
   ],
   "priorities": {
