@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-14T11:25:53.575Z",
+  "exportedAt": "2026-12-14T11:26:10.832Z",
   "people": [
     {
       "id": "p_anna",
@@ -2797,8 +2797,8 @@
     },
     {
       "id": "t_mxkfe4x6yir5v3",
-      "title": "запуск рекламы",
-      "notes": "",
+      "title": "запуск рекламы/созвон Влада",
+      "notes": "созвон",
       "date": "2026-12-14",
       "startTime": "",
       "endTime": "",
@@ -2809,7 +2809,7 @@
       "repeat": null,
       "history": [],
       "createdAt": "2026-12-12T13:03:24.522Z",
-      "updatedAt": "2026-12-12T13:03:24.522Z"
+      "updatedAt": "2026-12-14T11:26:10.232Z"
     }
   ],
   "priorities": {
