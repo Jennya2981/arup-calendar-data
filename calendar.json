@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-14T15:22:17.661Z",
+  "exportedAt": "2026-12-14T15:22:24.753Z",
   "people": [
     {
       "id": "p_anna",
@@ -617,7 +617,7 @@
       "title": "Пост Ксения",
       "notes": "",
       "date": "2026-12-14",
-      "startTime": "",
+      "startTime": "15:00",
       "endTime": "",
       "assigneeId": "p_mvimjmbq93u8vl",
       "priority": "low",
@@ -630,7 +630,7 @@
       },
       "history": [],
       "createdAt": "2026-11-09T21:08:27.811Z",
-      "updatedAt": "2026-12-14T11:25:52.968Z"
+      "updatedAt": "2026-12-14T15:22:24.139Z"
     },
     {
       "id": "t_mw9r6t5wusw90e",
