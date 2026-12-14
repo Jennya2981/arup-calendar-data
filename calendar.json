@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-14T15:22:09.360Z",
+  "exportedAt": "2026-12-14T15:22:17.661Z",
   "people": [
     {
       "id": "p_anna",
@@ -2800,7 +2800,7 @@
       "title": "запуск рекламы/созвон Влада",
       "notes": "ВК отправлено на модерацию",
       "date": "2026-12-14",
-      "startTime": "",
+      "startTime": "19:00",
       "endTime": "",
       "assigneeId": "p_igor",
       "priority": "info",
@@ -2809,7 +2809,7 @@
       "repeat": null,
       "history": [],
       "createdAt": "2026-12-12T13:03:24.522Z",
-      "updatedAt": "2026-12-14T15:22:08.755Z"
+      "updatedAt": "2026-12-14T15:22:17.058Z"
     }
   ],
   "priorities": {
