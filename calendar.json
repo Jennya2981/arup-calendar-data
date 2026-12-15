@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-15T19:03:19.047Z",
+  "exportedAt": "2026-12-15T19:04:03.531Z",
   "people": [
     {
       "id": "p_anna",
@@ -2810,6 +2810,22 @@
       "history": [],
       "createdAt": "2026-12-12T13:03:24.522Z",
       "updatedAt": "2026-12-15T19:03:08.317Z"
+    },
+    {
+      "id": "t_mxp2lh82i88m0z",
+      "title": "КОРПОРАТИВ!",
+      "notes": "Место - г. Москва, ул. Рогожский вал, д. 5, стр. 1\n\nРынок «Рогожский», Фудхолл.",
+      "date": "2026-12-20",
+      "startTime": "16:00",
+      "endTime": "",
+      "assigneeId": "p_anna",
+      "priority": "info",
+      "status": "todo",
+      "seriesId": "",
+      "repeat": null,
+      "history": [],
+      "createdAt": "2026-12-15T19:04:02.930Z",
+      "updatedAt": "2026-12-15T19:04:02.930Z"
     }
   ],
   "priorities": {
