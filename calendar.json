@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-19T11:54:51.029Z",
+  "exportedAt": "2026-12-19T11:55:13.547Z",
   "people": [
     {
       "id": "p_anna",
@@ -2826,6 +2826,22 @@
       "history": [],
       "createdAt": "2026-12-15T19:04:02.930Z",
       "updatedAt": "2026-12-15T19:04:02.930Z"
+    },
+    {
+      "id": "t_mxud1eia6x5qqx",
+      "title": "Пост про Вебинар",
+      "notes": "",
+      "date": "2026-12-19",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "priority": "normal",
+      "status": "done",
+      "seriesId": "",
+      "repeat": null,
+      "history": [],
+      "createdAt": "2026-12-19T11:55:12.947Z",
+      "updatedAt": "2026-12-19T11:55:12.947Z"
     }
   ],
   "priorities": {
