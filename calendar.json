@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-19T11:55:20.403Z",
+  "exportedAt": "2026-12-19T11:55:32.311Z",
   "people": [
     {
       "id": "p_anna",
@@ -2858,6 +2858,22 @@
       "history": [],
       "createdAt": "2026-12-19T11:55:19.801Z",
       "updatedAt": "2026-12-19T11:55:19.801Z"
+    },
+    {
+      "id": "t_mxud1szci2pgzk",
+      "title": "Пост про Вебинар УТРО",
+      "notes": "",
+      "date": "2026-12-22",
+      "startTime": "12:00",
+      "endTime": "",
+      "assigneeId": "",
+      "priority": "normal",
+      "status": "doing",
+      "seriesId": "",
+      "repeat": null,
+      "history": [],
+      "createdAt": "2026-12-19T11:55:31.704Z",
+      "updatedAt": "2026-12-19T11:55:31.704Z"
     }
   ],
   "priorities": {
