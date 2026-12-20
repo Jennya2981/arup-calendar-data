@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-20T21:20:33.311Z",
+  "exportedAt": "2026-12-20T21:20:59.908Z",
   "people": [
     {
       "id": "p_anna",
@@ -2874,6 +2874,22 @@
       "history": [],
       "createdAt": "2026-12-19T11:55:31.704Z",
       "updatedAt": "2026-12-19T11:55:31.704Z"
+    },
+    {
+      "id": "t_mxwcoucmzlbazm",
+      "title": "Прогон Вебинара",
+      "notes": "",
+      "date": "2026-12-22",
+      "startTime": "",
+      "endTime": "",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "priority": "normal",
+      "status": "doing",
+      "seriesId": "",
+      "repeat": null,
+      "history": [],
+      "createdAt": "2026-12-20T21:20:59.302Z",
+      "updatedAt": "2026-12-20T21:20:59.302Z"
     }
   ],
   "priorities": {
