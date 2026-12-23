@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-23T16:02:11.237Z",
+  "exportedAt": "2026-12-23T16:02:20.176Z",
   "people": [
     {
       "id": "p_anna",
@@ -2832,12 +2832,12 @@
       "endTime": "",
       "assigneeId": "",
       "priority": "normal",
-      "status": "doing",
+      "status": "done",
       "seriesId": "",
       "repeat": null,
       "history": [],
       "createdAt": "2026-12-19T11:55:19.801Z",
-      "updatedAt": "2026-12-19T11:55:41.077Z"
+      "updatedAt": "2026-12-23T16:02:19.562Z"
     },
     {
       "id": "t_mxud1szci2pgzk",
