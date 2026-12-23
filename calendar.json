@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-23T14:06:08.542Z",
+  "exportedAt": "2026-12-23T16:02:11.237Z",
   "people": [
     {
       "id": "p_anna",
@@ -411,26 +411,6 @@
       "history": [],
       "createdAt": "2026-11-09T21:07:58.000Z",
       "updatedAt": "2026-12-15T19:03:06.112Z"
-    },
-    {
-      "id": "t_mw9r665tv1rjm9",
-      "title": "Совещание",
-      "notes": "Обсуждение процессов",
-      "date": "2026-12-23",
-      "startTime": "20:00",
-      "endTime": "21:00",
-      "assigneeId": "p_anna",
-      "priority": "pr_mvimng6zi9fye5",
-      "status": "todo",
-      "seriesId": "t_mvimmz63yfxrl1",
-      "repeat": {
-        "freq": "weekly",
-        "interval": 1,
-        "until": "2026-12-29"
-      },
-      "history": [],
-      "createdAt": "2026-11-09T21:07:58.000Z",
-      "updatedAt": "2026-12-20T21:21:26.418Z"
     },
     {
       "id": "t_mw9r665tbzxcn1",
