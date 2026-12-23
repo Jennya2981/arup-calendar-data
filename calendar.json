@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-23T16:02:20.176Z",
+  "exportedAt": "2026-12-23T16:02:27.919Z",
   "people": [
     {
       "id": "p_anna",
@@ -614,14 +614,14 @@
     },
     {
       "id": "t_mw9r6t5wusw90e",
-      "title": "Пост Ксения",
+      "title": "Пост Ксения РЕРАЙТ старого поста",
       "notes": "",
       "date": "2026-12-21",
       "startTime": "",
       "endTime": "",
       "assigneeId": "p_mvimjmbq93u8vl",
       "priority": "low",
-      "status": "todo",
+      "status": "done",
       "seriesId": "t_mvzbwe1vq1j9ag",
       "repeat": {
         "freq": "weekdays",
@@ -630,7 +630,7 @@
       },
       "history": [],
       "createdAt": "2026-11-09T21:08:27.811Z",
-      "updatedAt": "2026-11-09T21:08:27.811Z"
+      "updatedAt": "2026-12-23T16:02:27.314Z"
     },
     {
       "id": "t_mw9r6t5wj3dh2c",
