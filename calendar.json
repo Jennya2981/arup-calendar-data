@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-23T16:02:27.919Z",
+  "exportedAt": "2026-12-24T13:13:58.408Z",
   "people": [
     {
       "id": "p_anna",
@@ -2648,7 +2648,7 @@
       "endTime": "",
       "assigneeId": "p_mvimjmbq93u8vl",
       "priority": "low",
-      "status": "todo",
+      "status": "done",
       "seriesId": "s_mxesbyup12ic78",
       "repeat": {
         "freq": "weekly",
@@ -2657,7 +2657,7 @@
       },
       "history": [],
       "createdAt": "2026-12-08T14:19:01.297Z",
-      "updatedAt": "2026-12-08T14:19:01.297Z"
+      "updatedAt": "2026-12-24T13:13:57.805Z"
     },
     {
       "id": "t_mxesbyuph89lw6",
@@ -2956,6 +2956,28 @@
       ],
       "createdAt": "2026-11-17T16:30:53.005Z",
       "updatedAt": "2026-11-24T20:49:07.864Z"
+    },
+    {
+      "id": "u_my1k946dshvu66",
+      "login": "Jennya",
+      "passHash": "15e2b0d3c33891ebb0f1ef609ec419420c20e320ce94c65fbc8c3312448eb225",
+      "email": "jennya2981@yandex.ru",
+      "assigneeId": "p_mvimjmbq93u8vl",
+      "notify": {
+        "onAssign": true,
+        "onMove": true,
+        "remind": true,
+        "beforeMinutes": [
+          15,
+          30,
+          60
+        ]
+      },
+      "channels": [
+        "email"
+      ],
+      "createdAt": "2026-12-24T12:51:33.349Z",
+      "updatedAt": "2026-12-24T12:51:33.349Z"
     }
   ]
 }
