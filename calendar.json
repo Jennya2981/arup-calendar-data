@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-28T12:48:31.860Z",
+  "exportedAt": "2026-12-28T12:48:51.389Z",
   "people": [
     {
       "id": "p_anna",
@@ -2661,14 +2661,14 @@
     },
     {
       "id": "t_mxesbyuph89lw6",
-      "title": "Пост Спец",
+      "title": "Пост поздравление с НГ",
       "notes": "",
       "date": "2026-12-31",
       "startTime": "",
       "endTime": "",
       "assigneeId": "p_mvimjmbq93u8vl",
       "priority": "low",
-      "status": "todo",
+      "status": "doing",
       "seriesId": "s_mxesbyup12ic78",
       "repeat": {
         "freq": "weekly",
@@ -2677,7 +2677,7 @@
       },
       "history": [],
       "createdAt": "2026-12-08T14:19:01.297Z",
-      "updatedAt": "2026-12-08T14:19:01.297Z"
+      "updatedAt": "2026-12-28T12:48:50.789Z"
     },
     {
       "id": "t_mxesbyup28zcwj",
