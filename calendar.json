@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-30T12:38:47.705Z",
+  "exportedAt": "2026-12-30T12:38:51.020Z",
   "people": [
     {
       "id": "p_anna",
@@ -972,7 +972,7 @@
       "id": "t_mw9rb1koyhkit6",
       "title": "Пост об изменения ТК 27",
       "notes": "",
-      "date": "2026-12-31",
+      "date": "2026-12-30",
       "startTime": "",
       "endTime": "",
       "assigneeId": "p_mvimjmbq93u8vl",
@@ -986,7 +986,7 @@
       },
       "history": [],
       "createdAt": "2026-11-09T21:11:45.336Z",
-      "updatedAt": "2026-12-30T12:38:47.102Z"
+      "updatedAt": "2026-12-30T12:38:50.420Z"
     },
     {
       "id": "t_mw9rb1koal0d59",
