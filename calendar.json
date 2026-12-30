@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-30T12:39:00.263Z",
+  "exportedAt": "2026-12-30T12:39:05.852Z",
   "people": [
     {
       "id": "p_anna",
@@ -2498,26 +2498,6 @@
       "history": [],
       "createdAt": "2026-12-08T14:18:36.988Z",
       "updatedAt": "2026-12-23T14:06:07.929Z"
-    },
-    {
-      "id": "t_mxesbg3g6vpq67",
-      "title": "Пост Спец",
-      "notes": "",
-      "date": "2026-12-29",
-      "startTime": "",
-      "endTime": "",
-      "assigneeId": "p_mvimjmbq93u8vl",
-      "priority": "low",
-      "status": "done",
-      "seriesId": "t_mxesavoexnbysb",
-      "repeat": {
-        "freq": "weekly",
-        "interval": 1,
-        "until": "2027-01-31"
-      },
-      "history": [],
-      "createdAt": "2026-12-08T14:18:36.988Z",
-      "updatedAt": "2026-12-29T11:35:08.827Z"
     },
     {
       "id": "t_mxesbg3g9pb1au",
