@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-30T12:38:51.020Z",
+  "exportedAt": "2026-12-30T12:39:00.263Z",
   "people": [
     {
       "id": "p_anna",
@@ -796,7 +796,7 @@
       "id": "t_mw9ra5cb2m50cj",
       "title": "Пост Влады про Спец",
       "notes": "",
-      "date": "2026-12-30",
+      "date": "2026-12-29",
       "startTime": "",
       "endTime": "",
       "assigneeId": "p_mvimjmbq93u8vl",
@@ -810,7 +810,7 @@
       },
       "history": [],
       "createdAt": "2026-11-09T21:11:03.563Z",
-      "updatedAt": "2026-12-30T12:38:33.862Z"
+      "updatedAt": "2026-12-30T12:38:59.660Z"
     },
     {
       "id": "t_mw9rapl16pv0bi",
