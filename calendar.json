@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "exportedAt": "2026-12-30T12:38:34.469Z",
+  "exportedAt": "2026-12-30T12:38:47.705Z",
   "people": [
     {
       "id": "p_anna",
@@ -970,14 +970,14 @@
     },
     {
       "id": "t_mw9rb1koyhkit6",
-      "title": "Пост Влада",
+      "title": "Пост об изменения ТК 27",
       "notes": "",
       "date": "2026-12-31",
       "startTime": "",
       "endTime": "",
       "assigneeId": "p_mvimjmbq93u8vl",
       "priority": "low",
-      "status": "todo",
+      "status": "done",
       "seriesId": "s_mw9rb1kowgb8v1",
       "repeat": {
         "freq": "weekly",
@@ -986,7 +986,7 @@
       },
       "history": [],
       "createdAt": "2026-11-09T21:11:45.336Z",
-      "updatedAt": "2026-11-09T21:11:45.336Z"
+      "updatedAt": "2026-12-30T12:38:47.102Z"
     },
     {
       "id": "t_mw9rb1koal0d59",
